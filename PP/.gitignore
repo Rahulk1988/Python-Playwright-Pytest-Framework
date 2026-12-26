@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+screenshots/*
+!screenshots/.gitkeep
+
+reports/*
+!reports/.gitkeep
+
+allure-results/
+allure-report/
